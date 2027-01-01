@@ -1,0 +1,577 @@
+duration,physiology,mode,replicate,subject,seed,start
+5,Stable,All links,0,0,71002,43
+5,Stable,All links,1,1,71002,41
+5,Stable,All links,2,2,71002,43
+5,Stable,All links,3,3,71002,42
+5,Stable,All links,4,4,71002,43
+5,Stable,All links,5,5,71002,41
+5,Stable,All links,6,6,71002,44
+5,Stable,All links,7,7,71002,43
+5,Stable,All links,8,8,71002,41
+5,Stable,All links,9,9,71002,44
+5,Stable,All links,10,10,71002,40
+5,Stable,All links,11,11,71002,42
+5,Stable,All links,12,12,71002,41
+5,Stable,All links,13,13,71002,40
+5,Stable,All links,14,14,71002,40
+5,Stable,All links,15,15,71002,42
+5,Stable,BP only,0,16,71002,43
+5,Stable,BP only,1,17,71002,44
+5,Stable,BP only,2,18,71002,43
+5,Stable,BP only,3,19,71002,44
+5,Stable,BP only,4,20,71002,42
+5,Stable,BP only,5,21,71002,43
+5,Stable,BP only,6,22,71002,41
+5,Stable,BP only,7,23,71002,43
+5,Stable,BP only,8,24,71002,40
+5,Stable,BP only,9,25,71002,43
+5,Stable,BP only,10,26,71002,42
+5,Stable,BP only,11,27,71002,43
+5,Stable,BP only,12,28,71002,44
+5,Stable,BP only,13,29,71002,41
+5,Stable,BP only,14,30,71002,42
+5,Stable,BP only,15,31,71002,42
+5,Stable,BP only / no PPG,0,32,71002,41
+5,Stable,BP only / no PPG,1,33,71002,41
+5,Stable,BP only / no PPG,2,34,71002,40
+5,Stable,BP only / no PPG,3,35,71002,44
+5,Stable,BP only / no PPG,4,36,71002,41
+5,Stable,BP only / no PPG,5,37,71002,44
+5,Stable,BP only / no PPG,6,38,71002,40
+5,Stable,BP only / no PPG,7,39,71002,44
+5,Stable,BP only / no PPG,8,40,71002,42
+5,Stable,BP only / no PPG,9,41,71002,42
+5,Stable,BP only / no PPG,10,42,71002,43
+5,Stable,BP only / no PPG,11,43,71002,44
+5,Stable,BP only / no PPG,12,44,71002,43
+5,Stable,BP only / no PPG,13,45,71002,43
+5,Stable,BP only / no PPG,14,46,71002,43
+5,Stable,BP only / no PPG,15,47,71002,44
+5,Dynamic,All links,0,48,71002,44
+5,Dynamic,All links,1,49,71002,44
+5,Dynamic,All links,2,50,71002,44
+5,Dynamic,All links,3,51,71002,43
+5,Dynamic,All links,4,52,71002,43
+5,Dynamic,All links,5,53,71002,40
+5,Dynamic,All links,6,54,71002,44
+5,Dynamic,All links,7,55,71002,42
+5,Dynamic,All links,8,56,71002,42
+5,Dynamic,All links,9,57,71002,40
+5,Dynamic,All links,10,58,71002,40
+5,Dynamic,All links,11,59,71002,44
+5,Dynamic,All links,12,60,71002,41
+5,Dynamic,All links,13,61,71002,40
+5,Dynamic,All links,14,62,71002,43
+5,Dynamic,All links,15,63,71002,44
+5,Dynamic,BP only,0,64,71002,41
+5,Dynamic,BP only,1,65,71002,41
+5,Dynamic,BP only,2,66,71002,40
+5,Dynamic,BP only,3,67,71002,40
+5,Dynamic,BP only,4,68,71002,44
+5,Dynamic,BP only,5,69,71002,43
+5,Dynamic,BP only,6,70,71002,41
+5,Dynamic,BP only,7,71,71002,44
+5,Dynamic,BP only,8,72,71002,41
+5,Dynamic,BP only,9,73,71002,43
+5,Dynamic,BP only,10,74,71002,41
+5,Dynamic,BP only,11,75,71002,44
+5,Dynamic,BP only,12,76,71002,44
+5,Dynamic,BP only,13,77,71002,40
+5,Dynamic,BP only,14,78,71002,43
+5,Dynamic,BP only,15,79,71002,42
+5,Dynamic,BP only / no PPG,0,80,71002,43
+5,Dynamic,BP only / no PPG,1,81,71002,44
+5,Dynamic,BP only / no PPG,2,82,71002,44
+5,Dynamic,BP only / no PPG,3,83,71002,40
+5,Dynamic,BP only / no PPG,4,84,71002,41
+5,Dynamic,BP only / no PPG,5,85,71002,40
+5,Dynamic,BP only / no PPG,6,86,71002,40
+5,Dynamic,BP only / no PPG,7,87,71002,40
+5,Dynamic,BP only / no PPG,8,88,71002,44
+5,Dynamic,BP only / no PPG,9,89,71002,44
+5,Dynamic,BP only / no PPG,10,90,71002,41
+5,Dynamic,BP only / no PPG,11,91,71002,40
+5,Dynamic,BP only / no PPG,12,92,71002,40
+5,Dynamic,BP only / no PPG,13,93,71002,42
+5,Dynamic,BP only / no PPG,14,94,71002,41
+5,Dynamic,BP only / no PPG,15,95,71002,44
+10,Stable,All links,0,96,71002,42
+10,Stable,All links,1,97,71002,40
+10,Stable,All links,2,98,71002,42
+10,Stable,All links,3,99,71002,43
+10,Stable,All links,4,100,71002,40
+10,Stable,All links,5,101,71002,40
+10,Stable,All links,6,102,71002,43
+10,Stable,All links,7,103,71002,42
+10,Stable,All links,8,104,71002,44
+10,Stable,All links,9,105,71002,42
+10,Stable,All links,10,106,71002,43
+10,Stable,All links,11,107,71002,42
+10,Stable,All links,12,108,71002,44
+10,Stable,All links,13,109,71002,44
+10,Stable,All links,14,110,71002,42
+10,Stable,All links,15,111,71002,43
+10,Stable,BP only,0,112,71002,41
+10,Stable,BP only,1,113,71002,44
+10,Stable,BP only,2,114,71002,40
+10,Stable,BP only,3,115,71002,41
+10,Stable,BP only,4,116,71002,42
+10,Stable,BP only,5,117,71002,44
+10,Stable,BP only,6,118,71002,42
+10,Stable,BP only,7,119,71002,40
+10,Stable,BP only,8,120,71002,41
+10,Stable,BP only,9,121,71002,44
+10,Stable,BP only,10,122,71002,43
+10,Stable,BP only,11,123,71002,44
+10,Stable,BP only,12,124,71002,44
+10,Stable,BP only,13,125,71002,44
+10,Stable,BP only,14,126,71002,43
+10,Stable,BP only,15,127,71002,41
+10,Stable,BP only / no PPG,0,128,71002,41
+10,Stable,BP only / no PPG,1,129,71002,43
+10,Stable,BP only / no PPG,2,130,71002,42
+10,Stable,BP only / no PPG,3,131,71002,44
+10,Stable,BP only / no PPG,4,132,71002,43
+10,Stable,BP only / no PPG,5,133,71002,43
+10,Stable,BP only / no PPG,6,134,71002,40
+10,Stable,BP only / no PPG,7,135,71002,44
+10,Stable,BP only / no PPG,8,136,71002,42
+10,Stable,BP only / no PPG,9,137,71002,40
+10,Stable,BP only / no PPG,10,138,71002,44
+10,Stable,BP only / no PPG,11,139,71002,42
+10,Stable,BP only / no PPG,12,140,71002,42
+10,Stable,BP only / no PPG,13,141,71002,40
+10,Stable,BP only / no PPG,14,142,71002,41
+10,Stable,BP only / no PPG,15,143,71002,42
+10,Dynamic,All links,0,144,71002,40
+10,Dynamic,All links,1,145,71002,42
+10,Dynamic,All links,2,146,71002,43
+10,Dynamic,All links,3,147,71002,41
+10,Dynamic,All links,4,148,71002,43
+10,Dynamic,All links,5,149,71002,41
+10,Dynamic,All links,6,150,71002,43
+10,Dynamic,All links,7,151,71002,43
+10,Dynamic,All links,8,152,71002,40
+10,Dynamic,All links,9,153,71002,44
+10,Dynamic,All links,10,154,71002,44
+10,Dynamic,All links,11,155,71002,42
+10,Dynamic,All links,12,156,71002,41
+10,Dynamic,All links,13,157,71002,43
+10,Dynamic,All links,14,158,71002,43
+10,Dynamic,All links,15,159,71002,42
+10,Dynamic,BP only,0,160,71002,40
+10,Dynamic,BP only,1,161,71002,44
+10,Dynamic,BP only,2,162,71002,41
+10,Dynamic,BP only,3,163,71002,41
+10,Dynamic,BP only,4,164,71002,42
+10,Dynamic,BP only,5,165,71002,40
+10,Dynamic,BP only,6,166,71002,41
+10,Dynamic,BP only,7,167,71002,40
+10,Dynamic,BP only,8,168,71002,42
+10,Dynamic,BP only,9,169,71002,43
+10,Dynamic,BP only,10,170,71002,44
+10,Dynamic,BP only,11,171,71002,40
+10,Dynamic,BP only,12,172,71002,44
+10,Dynamic,BP only,13,173,71002,44
+10,Dynamic,BP only,14,174,71002,44
+10,Dynamic,BP only,15,175,71002,42
+10,Dynamic,BP only / no PPG,0,176,71002,44
+10,Dynamic,BP only / no PPG,1,177,71002,42
+10,Dynamic,BP only / no PPG,2,178,71002,44
+10,Dynamic,BP only / no PPG,3,179,71002,42
+10,Dynamic,BP only / no PPG,4,180,71002,43
+10,Dynamic,BP only / no PPG,5,181,71002,44
+10,Dynamic,BP only / no PPG,6,182,71002,44
+10,Dynamic,BP only / no PPG,7,183,71002,41
+10,Dynamic,BP only / no PPG,8,184,71002,40
+10,Dynamic,BP only / no PPG,9,185,71002,42
+10,Dynamic,BP only / no PPG,10,186,71002,41
+10,Dynamic,BP only / no PPG,11,187,71002,40
+10,Dynamic,BP only / no PPG,12,188,71002,41
+10,Dynamic,BP only / no PPG,13,189,71002,42
+10,Dynamic,BP only / no PPG,14,190,71002,40
+10,Dynamic,BP only / no PPG,15,191,71002,41
+15,Stable,All links,0,192,71002,41
+15,Stable,All links,1,193,71002,43
+15,Stable,All links,2,194,71002,40
+15,Stable,All links,3,195,71002,40
+15,Stable,All links,4,196,71002,44
+15,Stable,All links,5,197,71002,44
+15,Stable,All links,6,198,71002,44
+15,Stable,All links,7,199,71002,40
+15,Stable,All links,8,200,71002,44
+15,Stable,All links,9,201,71002,40
+15,Stable,All links,10,202,71002,42
+15,Stable,All links,11,203,71002,43
+15,Stable,All links,12,204,71002,44
+15,Stable,All links,13,205,71002,40
+15,Stable,All links,14,206,71002,41
+15,Stable,All links,15,207,71002,40
+15,Stable,BP only,0,208,71002,40
+15,Stable,BP only,1,209,71002,42
+15,Stable,BP only,2,210,71002,43
+15,Stable,BP only,3,211,71002,42
+15,Stable,BP only,4,212,71002,41
+15,Stable,BP only,5,213,71002,43
+15,Stable,BP only,6,214,71002,41
+15,Stable,BP only,7,215,71002,42
+15,Stable,BP only,8,216,71002,44
+15,Stable,BP only,9,217,71002,43
+15,Stable,BP only,10,218,71002,44
+15,Stable,BP only,11,219,71002,43
+15,Stable,BP only,12,220,71002,40
+15,Stable,BP only,13,221,71002,42
+15,Stable,BP only,14,222,71002,42
+15,Stable,BP only,15,223,71002,41
+15,Stable,BP only / no PPG,0,224,71002,42
+15,Stable,BP only / no PPG,1,225,71002,42
+15,Stable,BP only / no PPG,2,226,71002,41
+15,Stable,BP only / no PPG,3,227,71002,44
+15,Stable,BP only / no PPG,4,228,71002,43
+15,Stable,BP only / no PPG,5,229,71002,41
+15,Stable,BP only / no PPG,6,230,71002,44
+15,Stable,BP only / no PPG,7,231,71002,41
+15,Stable,BP only / no PPG,8,232,71002,41
+15,Stable,BP only / no PPG,9,233,71002,44
+15,Stable,BP only / no PPG,10,234,71002,44
+15,Stable,BP only / no PPG,11,235,71002,43
+15,Stable,BP only / no PPG,12,236,71002,43
+15,Stable,BP only / no PPG,13,237,71002,41
+15,Stable,BP only / no PPG,14,238,71002,43
+15,Stable,BP only / no PPG,15,239,71002,41
+15,Dynamic,All links,0,240,71002,43
+15,Dynamic,All links,1,241,71002,43
+15,Dynamic,All links,2,242,71002,41
+15,Dynamic,All links,3,243,71002,41
+15,Dynamic,All links,4,244,71002,44
+15,Dynamic,All links,5,245,71002,43
+15,Dynamic,All links,6,246,71002,42
+15,Dynamic,All links,7,247,71002,42
+15,Dynamic,All links,8,248,71002,43
+15,Dynamic,All links,9,249,71002,41
+15,Dynamic,All links,10,250,71002,43
+15,Dynamic,All links,11,251,71002,44
+15,Dynamic,All links,12,252,71002,43
+15,Dynamic,All links,13,253,71002,40
+15,Dynamic,All links,14,254,71002,41
+15,Dynamic,All links,15,255,71002,40
+15,Dynamic,BP only,0,256,71002,41
+15,Dynamic,BP only,1,257,71002,42
+15,Dynamic,BP only,2,258,71002,42
+15,Dynamic,BP only,3,259,71002,40
+15,Dynamic,BP only,4,260,71002,40
+15,Dynamic,BP only,5,261,71002,41
+15,Dynamic,BP only,6,262,71002,44
+15,Dynamic,BP only,7,263,71002,42
+15,Dynamic,BP only,8,264,71002,44
+15,Dynamic,BP only,9,265,71002,41
+15,Dynamic,BP only,10,266,71002,42
+15,Dynamic,BP only,11,267,71002,40
+15,Dynamic,BP only,12,268,71002,41
+15,Dynamic,BP only,13,269,71002,42
+15,Dynamic,BP only,14,270,71002,40
+15,Dynamic,BP only,15,271,71002,41
+15,Dynamic,BP only / no PPG,0,272,71002,40
+15,Dynamic,BP only / no PPG,1,273,71002,44
+15,Dynamic,BP only / no PPG,2,274,71002,41
+15,Dynamic,BP only / no PPG,3,275,71002,43
+15,Dynamic,BP only / no PPG,4,276,71002,41
+15,Dynamic,BP only / no PPG,5,277,71002,40
+15,Dynamic,BP only / no PPG,6,278,71002,43
+15,Dynamic,BP only / no PPG,7,279,71002,40
+15,Dynamic,BP only / no PPG,8,280,71002,42
+15,Dynamic,BP only / no PPG,9,281,71002,43
+15,Dynamic,BP only / no PPG,10,282,71002,43
+15,Dynamic,BP only / no PPG,11,283,71002,44
+15,Dynamic,BP only / no PPG,12,284,71002,40
+15,Dynamic,BP only / no PPG,13,285,71002,44
+15,Dynamic,BP only / no PPG,14,286,71002,42
+15,Dynamic,BP only / no PPG,15,287,71002,41
+30,Stable,All links,0,288,71002,40
+30,Stable,All links,1,289,71002,40
+30,Stable,All links,2,290,71002,42
+30,Stable,All links,3,291,71002,42
+30,Stable,All links,4,292,71002,43
+30,Stable,All links,5,293,71002,43
+30,Stable,All links,6,294,71002,42
+30,Stable,All links,7,295,71002,43
+30,Stable,All links,8,296,71002,40
+30,Stable,All links,9,297,71002,41
+30,Stable,All links,10,298,71002,40
+30,Stable,All links,11,299,71002,43
+30,Stable,All links,12,300,71002,43
+30,Stable,All links,13,301,71002,41
+30,Stable,All links,14,302,71002,41
+30,Stable,All links,15,303,71002,40
+30,Stable,BP only,0,304,71002,42
+30,Stable,BP only,1,305,71002,41
+30,Stable,BP only,2,306,71002,40
+30,Stable,BP only,3,307,71002,42
+30,Stable,BP only,4,308,71002,41
+30,Stable,BP only,5,309,71002,41
+30,Stable,BP only,6,310,71002,41
+30,Stable,BP only,7,311,71002,41
+30,Stable,BP only,8,312,71002,42
+30,Stable,BP only,9,313,71002,43
+30,Stable,BP only,10,314,71002,43
+30,Stable,BP only,11,315,71002,44
+30,Stable,BP only,12,316,71002,43
+30,Stable,BP only,13,317,71002,40
+30,Stable,BP only,14,318,71002,42
+30,Stable,BP only,15,319,71002,41
+30,Stable,BP only / no PPG,0,320,71002,42
+30,Stable,BP only / no PPG,1,321,71002,43
+30,Stable,BP only / no PPG,2,322,71002,43
+30,Stable,BP only / no PPG,3,323,71002,43
+30,Stable,BP only / no PPG,4,324,71002,43
+30,Stable,BP only / no PPG,5,325,71002,40
+30,Stable,BP only / no PPG,6,326,71002,42
+30,Stable,BP only / no PPG,7,327,71002,42
+30,Stable,BP only / no PPG,8,328,71002,41
+30,Stable,BP only / no PPG,9,329,71002,41
+30,Stable,BP only / no PPG,10,330,71002,41
+30,Stable,BP only / no PPG,11,331,71002,40
+30,Stable,BP only / no PPG,12,332,71002,44
+30,Stable,BP only / no PPG,13,333,71002,43
+30,Stable,BP only / no PPG,14,334,71002,44
+30,Stable,BP only / no PPG,15,335,71002,41
+30,Dynamic,All links,0,336,71002,44
+30,Dynamic,All links,1,337,71002,42
+30,Dynamic,All links,2,338,71002,44
+30,Dynamic,All links,3,339,71002,41
+30,Dynamic,All links,4,340,71002,41
+30,Dynamic,All links,5,341,71002,40
+30,Dynamic,All links,6,342,71002,41
+30,Dynamic,All links,7,343,71002,41
+30,Dynamic,All links,8,344,71002,40
+30,Dynamic,All links,9,345,71002,42
+30,Dynamic,All links,10,346,71002,41
+30,Dynamic,All links,11,347,71002,40
+30,Dynamic,All links,12,348,71002,40
+30,Dynamic,All links,13,349,71002,40
+30,Dynamic,All links,14,350,71002,43
+30,Dynamic,All links,15,351,71002,43
+30,Dynamic,BP only,0,352,71002,44
+30,Dynamic,BP only,1,353,71002,40
+30,Dynamic,BP only,2,354,71002,42
+30,Dynamic,BP only,3,355,71002,44
+30,Dynamic,BP only,4,356,71002,43
+30,Dynamic,BP only,5,357,71002,40
+30,Dynamic,BP only,6,358,71002,43
+30,Dynamic,BP only,7,359,71002,42
+30,Dynamic,BP only,8,360,71002,44
+30,Dynamic,BP only,9,361,71002,40
+30,Dynamic,BP only,10,362,71002,43
+30,Dynamic,BP only,11,363,71002,42
+30,Dynamic,BP only,12,364,71002,42
+30,Dynamic,BP only,13,365,71002,42
+30,Dynamic,BP only,14,366,71002,44
+30,Dynamic,BP only,15,367,71002,40
+30,Dynamic,BP only / no PPG,0,368,71002,43
+30,Dynamic,BP only / no PPG,1,369,71002,44
+30,Dynamic,BP only / no PPG,2,370,71002,42
+30,Dynamic,BP only / no PPG,3,371,71002,44
+30,Dynamic,BP only / no PPG,4,372,71002,44
+30,Dynamic,BP only / no PPG,5,373,71002,44
+30,Dynamic,BP only / no PPG,6,374,71002,43
+30,Dynamic,BP only / no PPG,7,375,71002,41
+30,Dynamic,BP only / no PPG,8,376,71002,43
+30,Dynamic,BP only / no PPG,9,377,71002,44
+30,Dynamic,BP only / no PPG,10,378,71002,41
+30,Dynamic,BP only / no PPG,11,379,71002,44
+30,Dynamic,BP only / no PPG,12,380,71002,40
+30,Dynamic,BP only / no PPG,13,381,71002,44
+30,Dynamic,BP only / no PPG,14,382,71002,43
+30,Dynamic,BP only / no PPG,15,383,71002,43
+60,Stable,All links,0,384,71002,40
+60,Stable,All links,1,385,71002,40
+60,Stable,All links,2,386,71002,41
+60,Stable,All links,3,387,71002,42
+60,Stable,All links,4,388,71002,43
+60,Stable,All links,5,389,71002,43
+60,Stable,All links,6,390,71002,43
+60,Stable,All links,7,391,71002,42
+60,Stable,All links,8,392,71002,44
+60,Stable,All links,9,393,71002,43
+60,Stable,All links,10,394,71002,41
+60,Stable,All links,11,395,71002,40
+60,Stable,All links,12,396,71002,44
+60,Stable,All links,13,397,71002,44
+60,Stable,All links,14,398,71002,42
+60,Stable,All links,15,399,71002,43
+60,Stable,BP only,0,400,71002,44
+60,Stable,BP only,1,401,71002,42
+60,Stable,BP only,2,402,71002,40
+60,Stable,BP only,3,403,71002,41
+60,Stable,BP only,4,404,71002,40
+60,Stable,BP only,5,405,71002,42
+60,Stable,BP only,6,406,71002,43
+60,Stable,BP only,7,407,71002,43
+60,Stable,BP only,8,408,71002,43
+60,Stable,BP only,9,409,71002,41
+60,Stable,BP only,10,410,71002,44
+60,Stable,BP only,11,411,71002,41
+60,Stable,BP only,12,412,71002,44
+60,Stable,BP only,13,413,71002,43
+60,Stable,BP only,14,414,71002,42
+60,Stable,BP only,15,415,71002,44
+60,Stable,BP only / no PPG,0,416,71002,41
+60,Stable,BP only / no PPG,1,417,71002,42
+60,Stable,BP only / no PPG,2,418,71002,44
+60,Stable,BP only / no PPG,3,419,71002,40
+60,Stable,BP only / no PPG,4,420,71002,44
+60,Stable,BP only / no PPG,5,421,71002,40
+60,Stable,BP only / no PPG,6,422,71002,44
+60,Stable,BP only / no PPG,7,423,71002,40
+60,Stable,BP only / no PPG,8,424,71002,40
+60,Stable,BP only / no PPG,9,425,71002,43
+60,Stable,BP only / no PPG,10,426,71002,43
+60,Stable,BP only / no PPG,11,427,71002,43
+60,Stable,BP only / no PPG,12,428,71002,41
+60,Stable,BP only / no PPG,13,429,71002,41
+60,Stable,BP only / no PPG,14,430,71002,40
+60,Stable,BP only / no PPG,15,431,71002,44
+60,Dynamic,All links,0,432,71002,42
+60,Dynamic,All links,1,433,71002,43
+60,Dynamic,All links,2,434,71002,43
+60,Dynamic,All links,3,435,71002,40
+60,Dynamic,All links,4,436,71002,40
+60,Dynamic,All links,5,437,71002,44
+60,Dynamic,All links,6,438,71002,44
+60,Dynamic,All links,7,439,71002,43
+60,Dynamic,All links,8,440,71002,44
+60,Dynamic,All links,9,441,71002,43
+60,Dynamic,All links,10,442,71002,43
+60,Dynamic,All links,11,443,71002,44
+60,Dynamic,All links,12,444,71002,42
+60,Dynamic,All links,13,445,71002,42
+60,Dynamic,All links,14,446,71002,44
+60,Dynamic,All links,15,447,71002,41
+60,Dynamic,BP only,0,448,71002,42
+60,Dynamic,BP only,1,449,71002,40
+60,Dynamic,BP only,2,450,71002,42
+60,Dynamic,BP only,3,451,71002,40
+60,Dynamic,BP only,4,452,71002,43
+60,Dynamic,BP only,5,453,71002,44
+60,Dynamic,BP only,6,454,71002,44
+60,Dynamic,BP only,7,455,71002,41
+60,Dynamic,BP only,8,456,71002,41
+60,Dynamic,BP only,9,457,71002,43
+60,Dynamic,BP only,10,458,71002,43
+60,Dynamic,BP only,11,459,71002,43
+60,Dynamic,BP only,12,460,71002,43
+60,Dynamic,BP only,13,461,71002,42
+60,Dynamic,BP only,14,462,71002,42
+60,Dynamic,BP only,15,463,71002,41
+60,Dynamic,BP only / no PPG,0,464,71002,43
+60,Dynamic,BP only / no PPG,1,465,71002,41
+60,Dynamic,BP only / no PPG,2,466,71002,42
+60,Dynamic,BP only / no PPG,3,467,71002,41
+60,Dynamic,BP only / no PPG,4,468,71002,43
+60,Dynamic,BP only / no PPG,5,469,71002,41
+60,Dynamic,BP only / no PPG,6,470,71002,41
+60,Dynamic,BP only / no PPG,7,471,71002,44
+60,Dynamic,BP only / no PPG,8,472,71002,42
+60,Dynamic,BP only / no PPG,9,473,71002,42
+60,Dynamic,BP only / no PPG,10,474,71002,40
+60,Dynamic,BP only / no PPG,11,475,71002,40
+60,Dynamic,BP only / no PPG,12,476,71002,43
+60,Dynamic,BP only / no PPG,13,477,71002,43
+60,Dynamic,BP only / no PPG,14,478,71002,40
+60,Dynamic,BP only / no PPG,15,479,71002,40
+120,Stable,All links,0,480,71002,43
+120,Stable,All links,1,481,71002,42
+120,Stable,All links,2,482,71002,43
+120,Stable,All links,3,483,71002,43
+120,Stable,All links,4,484,71002,44
+120,Stable,All links,5,485,71002,43
+120,Stable,All links,6,486,71002,41
+120,Stable,All links,7,487,71002,43
+120,Stable,All links,8,488,71002,41
+120,Stable,All links,9,489,71002,40
+120,Stable,All links,10,490,71002,40
+120,Stable,All links,11,491,71002,41
+120,Stable,All links,12,492,71002,42
+120,Stable,All links,13,493,71002,41
+120,Stable,All links,14,494,71002,42
+120,Stable,All links,15,495,71002,40
+120,Stable,BP only,0,496,71002,43
+120,Stable,BP only,1,497,71002,44
+120,Stable,BP only,2,498,71002,44
+120,Stable,BP only,3,499,71002,42
+120,Stable,BP only,4,500,71002,44
+120,Stable,BP only,5,501,71002,41
+120,Stable,BP only,6,502,71002,41
+120,Stable,BP only,7,503,71002,43
+120,Stable,BP only,8,504,71002,40
+120,Stable,BP only,9,505,71002,44
+120,Stable,BP only,10,506,71002,43
+120,Stable,BP only,11,507,71002,40
+120,Stable,BP only,12,508,71002,44
+120,Stable,BP only,13,509,71002,40
+120,Stable,BP only,14,510,71002,42
+120,Stable,BP only,15,511,71002,44
+120,Stable,BP only / no PPG,0,512,71002,44
+120,Stable,BP only / no PPG,1,513,71002,40
+120,Stable,BP only / no PPG,2,514,71002,40
+120,Stable,BP only / no PPG,3,515,71002,44
+120,Stable,BP only / no PPG,4,516,71002,42
+120,Stable,BP only / no PPG,5,517,71002,44
+120,Stable,BP only / no PPG,6,518,71002,40
+120,Stable,BP only / no PPG,7,519,71002,44
+120,Stable,BP only / no PPG,8,520,71002,44
+120,Stable,BP only / no PPG,9,521,71002,44
+120,Stable,BP only / no PPG,10,522,71002,44
+120,Stable,BP only / no PPG,11,523,71002,44
+120,Stable,BP only / no PPG,12,524,71002,43
+120,Stable,BP only / no PPG,13,525,71002,41
+120,Stable,BP only / no PPG,14,526,71002,40
+120,Stable,BP only / no PPG,15,527,71002,41
+120,Dynamic,All links,0,528,71002,40
+120,Dynamic,All links,1,529,71002,44
+120,Dynamic,All links,2,530,71002,44
+120,Dynamic,All links,3,531,71002,43
+120,Dynamic,All links,4,532,71002,43
+120,Dynamic,All links,5,533,71002,44
+120,Dynamic,All links,6,534,71002,44
+120,Dynamic,All links,7,535,71002,43
+120,Dynamic,All links,8,536,71002,42
+120,Dynamic,All links,9,537,71002,40
+120,Dynamic,All links,10,538,71002,41
+120,Dynamic,All links,11,539,71002,44
+120,Dynamic,All links,12,540,71002,43
+120,Dynamic,All links,13,541,71002,40
+120,Dynamic,All links,14,542,71002,41
+120,Dynamic,All links,15,543,71002,41
+120,Dynamic,BP only,0,544,71002,42
+120,Dynamic,BP only,1,545,71002,41
+120,Dynamic,BP only,2,546,71002,43
+120,Dynamic,BP only,3,547,71002,42
+120,Dynamic,BP only,4,548,71002,41
+120,Dynamic,BP only,5,549,71002,41
+120,Dynamic,BP only,6,550,71002,43
+120,Dynamic,BP only,7,551,71002,41
+120,Dynamic,BP only,8,552,71002,41
+120,Dynamic,BP only,9,553,71002,42
+120,Dynamic,BP only,10,554,71002,40
+120,Dynamic,BP only,11,555,71002,41
+120,Dynamic,BP only,12,556,71002,44
+120,Dynamic,BP only,13,557,71002,42
+120,Dynamic,BP only,14,558,71002,41
+120,Dynamic,BP only,15,559,71002,41
+120,Dynamic,BP only / no PPG,0,560,71002,43
+120,Dynamic,BP only / no PPG,1,561,71002,42
+120,Dynamic,BP only / no PPG,2,562,71002,44
+120,Dynamic,BP only / no PPG,3,563,71002,41
+120,Dynamic,BP only / no PPG,4,564,71002,42
+120,Dynamic,BP only / no PPG,5,565,71002,40
+120,Dynamic,BP only / no PPG,6,566,71002,43
+120,Dynamic,BP only / no PPG,7,567,71002,43
+120,Dynamic,BP only / no PPG,8,568,71002,43
+120,Dynamic,BP only / no PPG,9,569,71002,42
+120,Dynamic,BP only / no PPG,10,570,71002,40
+120,Dynamic,BP only / no PPG,11,571,71002,41
+120,Dynamic,BP only / no PPG,12,572,71002,42
+120,Dynamic,BP only / no PPG,13,573,71002,42
+120,Dynamic,BP only / no PPG,14,574,71002,40
+120,Dynamic,BP only / no PPG,15,575,71002,41

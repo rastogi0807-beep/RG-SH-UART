@@ -1,0 +1,5 @@
+method,max_abs_NRMSE_difference,max_abs_energy_difference
+Full EKF,2.220446049250313e-16,0.0
+Round robin,2.220446049250313e-16,0.0
+Robust full,2.220446049250313e-16,0.0
+Default SH-UADT,2.220446049250313e-16,1.4210854715202004e-14
